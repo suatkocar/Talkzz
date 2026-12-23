@@ -122,7 +122,7 @@ On macOS 27.3 and later, press **+** in System Settings, choose Talkzz, then **O
 
 When an update is ready, a small dot appears on the menu bar icon. Nothing pops up while you work.
 
-Choose **Update to Talkzz…** in the menu when it suits you, or look yourself with **Check Now** in Settings → General. Talkzz asks talkzz.app once a day whether there is a new version. The update comes from the [releases](https://github.com/suatkocar/Talkzz/releases) on this page and is installed only if it carries our signature. What is new in each version is in the [changelog](CHANGELOG.md).
+Choose **Update to Talkzz…** in the menu when it suits you, or look yourself with **Check Now** in Settings → General. Talkzz asks talkzz.app every time it starts, and once a day while it stays open, whether there is a new version. The update comes from the [releases](https://github.com/suatkocar/Talkzz/releases) on this page and is installed only if it carries our signature. What is new in each version is in the [changelog](CHANGELOG.md).
 
 ## Never recorded. Never tracked.
 

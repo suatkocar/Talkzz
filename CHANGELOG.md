@@ -2,6 +2,14 @@
 
 What is new in each version of Talkzz.
 
+## 1.0.1 — 23 December 2026
+
+- **You hear of updates sooner.** Talkzz looks for a new version every time it starts, and once a day while it stays open. Before, the dot could stay away on a Mac with an app that keeps all other apps up to date.
+- **A personal link gets an answer you can see.** Press **Open in Talkzz**, and Settings shows that you are connected, or why it did not work.
+- **No lost words with a Deepgram key.** The end of a dictation now arrives in full on a slow or interrupted connection.
+- **The menu bar icon stays visible beside the update dot** on a dark menu bar.
+- **The version** is at the bottom left of Settings.
+
 ## 1.0.0 — 23 December 2026
 
 The first public version.
