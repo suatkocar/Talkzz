@@ -22,10 +22,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://talkzz.app"><img src="docs/images/film.webp" width="560" alt="The Talkzz film: the panel writes a sentence while someone speaks"></a><br>
-  <a href="https://talkzz.app">Watch the film</a> on talkzz.app
-</p>
+https://github.com/user-attachments/assets/450783fa-4937-4c9a-8d94-ee7a1260c51f
 
 ## One key. Every app.
 
