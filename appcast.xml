@@ -6,6 +6,27 @@
     <description>New versions of Talkzz</description>
     <language>en</language>
     <item>
+      <title>Talkzz 1.0.2</title>
+      <link>https://talkzz.app/</link>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 23 Dec 2026 17:27:23 +0000</pubDate>
+      <sparkle:fullReleaseNotesLink>https://github.com/suatkocar/Talkzz/blob/main/CHANGELOG.md</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+A small update.
+
+- **Setup shows you what to press:** a small card beside System Settings, step by step.
+- **You see what is new when you start Talkzz.** While it stays open, there is only the dot.
+- **No missed updates** when there is no connection at the start.
+]]></description>
+      <enclosure
+        url="https://github.com/suatkocar/Talkzz/releases/download/v1.0.2/Talkzz.dmg"
+        length="25248121"
+        type="application/octet-stream"
+        sparkle:edSignature="X51tkF8z8b2VRcujqV5lgvxe1AhOHbFvkny/escjWLmzpmeUj0Hm9LGvHjPXvT8+oToDzUyUHiBbDiUAc3jdCg==" />
+    </item>
+    <item>
       <title>Talkzz 1.0.1</title>
       <link>https://talkzz.app/</link>
       <sparkle:version>17</sparkle:version>
