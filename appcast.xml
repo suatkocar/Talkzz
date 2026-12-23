@@ -6,6 +6,28 @@
     <description>New versions of Talkzz</description>
     <language>en</language>
     <item>
+      <title>Talkzz 1.0.1</title>
+      <link>https://talkzz.app/</link>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 23 Dec 2026 13:23:10 +0000</pubDate>
+      <sparkle:fullReleaseNotesLink>https://github.com/suatkocar/Talkzz/blob/main/CHANGELOG.md</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+A small update.
+
+- **You hear of updates sooner:** Talkzz looks every time it starts, and once a day while it stays open.
+- **A personal link gets an answer you can see,** in Settings.
+- **No lost words with a Deepgram key** on a slow or interrupted connection.
+- **The menu bar icon stays visible** beside the update dot.
+]]></description>
+      <enclosure
+        url="https://github.com/suatkocar/Talkzz/releases/download/v1.0.1/Talkzz.dmg"
+        length="22302265"
+        type="application/octet-stream"
+        sparkle:edSignature="XgDt4Z47wLK/K86DkeLx//BFlbmoJW5g9xBGDuoDPSinPKbX1ySKzJm7pgjyQqEwYbHZsev9l69EAKUT2JigDQ==" />
+    </item>
+    <item>
       <title>Talkzz 1.0.0</title>
       <link>https://talkzz.app/</link>
       <sparkle:version>16</sparkle:version>
