@@ -2,6 +2,13 @@
 
 What is new in each version of Talkzz.
 
+## 1.0.2 — 23 December 2026
+
+- **Setup shows you what to press.** A small card beside System Settings points at the next button, step by step, and goes away when Talkzz has its permission.
+- **You see what is new when you start Talkzz.** If there is a new version, its window opens. While Talkzz stays open there is only the dot on the menu bar icon, as before.
+- **No missed updates without a connection.** If there is none when Talkzz starts, for example right after you log in, it looks again a few moments later.
+- **Update to Talkzz…** no longer leaves the menu open in front of the window.
+
 ## 1.0.1 — 23 December 2026
 
 - **You hear of updates sooner.** Talkzz looks for a new version every time it starts, and once a day while it stays open. Before, the dot could stay away on a Mac with an app that keeps all other apps up to date.
