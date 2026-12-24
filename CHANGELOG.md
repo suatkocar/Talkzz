@@ -2,6 +2,16 @@
 
 What is new in each version of Talkzz.
 
+## 1.0.4 — 24 December 2026
+
+Three new choices in Settings → General. Nothing changes until you make one.
+
+- **Press Return after pasting.** Talkzz sends your message for you, always or only when you press the dictation key twice to end.
+- **Keep the text on the clipboard.** As before, or only when it could not be pasted: then what you had copied comes back, a picture or a file too.
+- **Start over.** A key such as ⌃ fn clears what you have said so far, and Talkzz listens on.
+
+In History, **Show in Finder** opens the folder your dictations are kept in.
+
 ## 1.0.3 — 24 December 2026
 
 - **History.** Turn on **Keep my dictations** in Settings → History, and they stay on your Mac to listen to, read and copy again. It is off until you turn it on, and nothing of it goes to us, to iCloud or into Time Machine.

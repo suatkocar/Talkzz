@@ -149,6 +149,16 @@ They are on your clipboard, so press ⌘V. This happens in password fields, or w
 **Can other sounds be quiet while I dictate?**<br>
 Yes. Turn on **Mute other sounds** in Settings → General. They come back the moment you stop.
 
+**Can Talkzz send my message, too?**<br>
+Yes. Turn on **Press Return after pasting** in Settings → General, always or only when you press the dictation key twice. A key such as ⌃ fn to start over while you speak is there as well, and what you had copied can come back after each dictation.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/general-dark.webp">
+    <img src="docs/images/general-light.webp" width="700" alt="Settings, General: fn as the dictation key and ⌃ fn to start over, then Press Return after pasting and Keep the text on the clipboard, then appearance, permissions and updates">
+  </picture>
+</p>
+
 **Is the source code here?**<br>
 No. This page holds the app, its releases and its updates.
 
