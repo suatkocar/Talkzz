@@ -6,6 +6,29 @@
     <description>New versions of Talkzz</description>
     <language>en</language>
     <item>
+      <title>Talkzz 1.0.4</title>
+      <link>https://talkzz.app/</link>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 24 Dec 2026 16:17:56 +0000</pubDate>
+      <sparkle:fullReleaseNotesLink>https://github.com/suatkocar/Talkzz/blob/main/CHANGELOG.md</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+New in Settings → General. Nothing changes until you choose it:
+
+- **Press Return after pasting:** Talkzz sends your message, always or only when you press the dictation key twice.
+- **Keep the text on the clipboard:** if you like, only when it could not be pasted. What you had copied comes back.
+- **Start over:** a key such as ⌃ fn clears what you have said, and Talkzz listens on.
+
+In History, **Show in Finder** opens the folder your dictations are kept in.
+]]></description>
+      <enclosure
+        url="https://github.com/suatkocar/Talkzz/releases/download/v1.0.4/Talkzz.dmg"
+        length="25847652"
+        type="application/octet-stream"
+        sparkle:edSignature="Z9jAxHleQpOMZBjfeP2LU8yqIHsiXtkxpN/jpttZ8K0tlQ1j0NymkOK/uPEE9eNG2zw88ylkYhUQECqtJil0CQ==" />
+    </item>
+    <item>
       <title>Talkzz 1.0.3</title>
       <link>https://talkzz.app/</link>
       <sparkle:version>19</sparkle:version>
