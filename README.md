@@ -56,13 +56,13 @@ Choose where your voice goes, and see plainly what leaves your Mac.
 
 | | How it works | What leaves your Mac |
 | --- | --- | --- |
-| **Invited account** | Open a personal link sent to you. Live dictation and translation right away, with no sign-up form. | Your voice while you speak. It becomes text and is never saved. |
+| **Invited account** | Open a personal link sent to you. Live dictation and translation right away, with no sign-up form. | Your voice while you speak. It becomes text, and we save neither. |
 | **Your own key** | Connect directly to Azure, OpenAI, ElevenLabs, or Deepgram. Your key stays in macOS Keychain. | Audio goes straight to your provider. Nothing touches our server. |
-| **On this Mac** | Download an offline speech model onto your Mac or use Apple’s built-in dictation. Completely offline. | Nothing. Once the model is there, it works without the internet. |
+| **On this Mac** | Download an offline speech model onto your Mac or use Apple’s built-in dictation. Completely offline. | Nothing, unless you add a key for translation. |
 
 Invited accounts are personal. Without a link, use your own key or a model on this Mac.
 
-**Who translates.** An invited account translates in the cloud. OpenAI and Azure translate with your own key. With ElevenLabs, Deepgram, or a model on this Mac, Apple translates on your Mac; that needs macOS 26 or later and the language pack from System Settings → General → Language & Region.
+**Who translates.** An invited account translates in the cloud. OpenAI and Azure translate with your own key. With ElevenLabs, Deepgram, or a model on this Mac, Apple translates on your Mac; that needs macOS 26 or later and covers fewer languages. The menu shows which, and offers the download where one is needed. For all of them, add an OpenAI or Azure key **Only for translation** in Settings → Speech. It gets your text and never your voice.
 
 ### Download once. Speak offline.
 
@@ -71,7 +71,7 @@ Pick a model, try it with your own voice, and dictate without the internet.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/models-dark.webp">
-    <img src="docs/images/models-light.webp" width="700" alt="Settings, Local Models: Whisper Large v3 Turbo with 100 languages and 846 MB, Nemotron Labs Unified with 25 languages and 706 MB, and Apple Dictation, built into macOS">
+    <img src="docs/images/models-light.webp" width="700" alt="Settings, Speech: Talkzz Cloud, your own key, and the models on this Mac: Nemotron Labs Unified with 25 languages and 706 MB, Whisper Large v3 Turbo with 100 languages and 846 MB, in use, and Apple Dictation, built into macOS">
   </picture>
 </p>
 
@@ -121,11 +121,13 @@ When an update is ready, a small dot appears on the menu bar icon. Nothing pops 
 
 Choose **Update to Talkzz…** in the menu when it suits you, or look yourself with **Check Now** in Settings → General. Talkzz asks talkzz.app every time it starts, and once a day while it stays open, whether there is a new version. The update comes from the [releases](https://github.com/suatkocar/Talkzz/releases) on this page and is installed only if it carries our signature. What is new in each version is in the [changelog](CHANGELOG.md).
 
-## Never recorded. Never tracked.
+## Never recorded unless you ask. Never tracked.
 
-- **On this Mac.** When you choose an offline model or Apple’s built-in dictation, Talkzz does not use the internet while it listens. Your voice and text never leave your Mac.
+- **On this Mac.** When you choose an offline model or Apple’s built-in dictation, your voice never leaves your Mac. Neither does your text, unless you add a key “Only for translation”: its provider then gets your text to translate it. Without such a key, Talkzz does not use the internet while it listens.
 - **Your own key.** It is kept only in macOS Keychain. Audio streams straight from your Mac to the provider you chose and never passes through our server.
-- **Invited account.** Your voice goes through talkzz.app, becomes text and is translated if you want. Neither your voice nor your text is ever saved. Speech and translation run at our cloud provider. For each invited account we keep a name, a one-way code for its Mac and its monthly usage, nothing you said.
+- **Invited account.** Your voice goes through talkzz.app, becomes text and is translated if you want. We save neither your voice nor your text. Speech and translation run at our cloud provider. For each invited account we keep a name, a one-way code for its Mac and its monthly usage, nothing you said.
+- **Your history, only if you want it.** Talkzz saves nothing you say unless you turn on **Keep my dictations** in Settings → History. Then they stay on your Mac, with their sound if you like: not with us, not in iCloud.
+- **A dropped connection loses nothing.** What you said waits on your Mac until you press **Try Again**. If you quit before that, Talkzz asks first.
 - **No hidden accounts, no trackers.** Until you choose how to run it, Talkzz connects only to look for updates.
 
 Model files download directly from Hugging Face, only when you choose Download. The full text is on the [privacy page](https://talkzz.app/privacy).
@@ -144,11 +146,14 @@ macOS uses this key too. The setup offers **Set to Do Nothing**. Later you find 
 **My words did not appear.**<br>
 They are on your clipboard, so press ⌘V. This happens in password fields, or when you change the window before the text is pasted. **Copy Last Dictation** in the menu brings back the last text.
 
+**Can other sounds be quiet while I dictate?**<br>
+Yes. Turn on **Mute other sounds** in Settings → General. They come back the moment you stop.
+
 **Is the source code here?**<br>
 No. This page holds the app, its releases and its updates.
 
 **How do I remove it?**<br>
-Remove your key under Settings → Own Key, or disconnect under Settings → Account. Quit Talkzz and move it to the Trash. Its settings and models are in `~/Library/Application Support/Talkzz`.
+Remove your key or disconnect your account under Settings → Speech. Quit Talkzz and move it to the Trash. Its settings, its models and the dictations you kept are in `~/Library/Application Support/Talkzz`.
 
 **Something does not work.**<br>
 [Open an issue](https://github.com/suatkocar/Talkzz/issues) with your macOS version and what you saw. Please never paste your personal link or a key there.
