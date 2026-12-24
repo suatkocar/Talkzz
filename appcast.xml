@@ -6,6 +6,29 @@
     <description>New versions of Talkzz</description>
     <language>en</language>
     <item>
+      <title>Talkzz 1.0.3</title>
+      <link>https://talkzz.app/</link>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 24 Dec 2026 09:40:53 +0000</pubDate>
+      <sparkle:fullReleaseNotesLink>https://github.com/suatkocar/Talkzz/blob/main/CHANGELOG.md</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+What you can do now:
+
+- **History:** keep your dictations on your Mac, to listen to, read and copy again. Off until you turn it on.
+- **Try Again:** a dictation that could not be written down waits for you.
+- **Translate in more ways,** also with a model on your Mac. An OpenAI key can be only for that: it gets your text, never your voice.
+- **Mute other sounds** while you dictate, if you like.
+- **Settings** is larger and calmer.
+]]></description>
+      <enclosure
+        url="https://github.com/suatkocar/Talkzz/releases/download/v1.0.3/Talkzz.dmg"
+        length="25742548"
+        type="application/octet-stream"
+        sparkle:edSignature="3rXBEUeOEZWdpDOR+n0jA8dyCO48SYCi0AduKwq1uQ9xI9WPwd3xaHyQUCoxQ2xBE2A+FDfq4PfTk8Ngl0EXBQ==" />
+    </item>
+    <item>
       <title>Talkzz 1.0.2</title>
       <link>https://talkzz.app/</link>
       <sparkle:version>18</sparkle:version>
