@@ -6,6 +6,31 @@
     <description>New versions of Talkzz</description>
     <language>en</language>
     <item>
+      <title>Talkzz 1.0.5</title>
+      <link>https://talkzz.app/</link>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 28 Dec 2026 12:34:17 +0000</pubDate>
+      <sparkle:fullReleaseNotesLink>https://github.com/suatkocar/Talkzz/blob/main/CHANGELOG.md</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+New in this version:
+
+- **Clicked away while speaking?** Your text returns to where you began. If no field takes it, Talkzz tells you and keeps it ready.
+- **fn + ⌘ opens your History.** Paste a past text again, search or pin it, or end a dictation with fn + ⌘ so it waits for later.
+- **fn + ⌥ takes the last text back,** and fn + ⌃ starts over while you speak (Esc brings cleared words back). Settings → General turns either off.
+- **Hold to talk, or Hands free.** Hold your key while you speak, or say “Hey Talkzz” to start and “Done” to end (Settings → General).
+- **80 languages, up from 60,** each with a model that works without the internet. Settings → Speech shows how many of 100 words each one gets right.
+- **Translation without the internet, into 63 languages.** Choose who translates in Settings → Speech, where you can see the download size and, when available, the translation time and score.
+- **Works without Accessibility permission.** Press your key, speak, press again, and paste with ⌘V, or allow individual apps in System Settings.
+]]></description>
+      <enclosure
+        url="https://github.com/suatkocar/Talkzz/releases/download/v1.0.5/Talkzz.dmg"
+        length="61254109"
+        type="application/octet-stream"
+        sparkle:edSignature="AgBVTkBLkgZqvVmDbSGdXlIFZ1sjA3q2UFIiRE/4CwjYF2rVb4/qznV/gZa8yXlDkVjAbb2rB/xbps6Q1LhyBg==" />
+    </item>
+    <item>
       <title>Talkzz 1.0.4</title>
       <link>https://talkzz.app/</link>
       <sparkle:version>21</sparkle:version>
